@@ -1,4 +1,5 @@
 * What is a derivative?
+> A derivative represents a contract between a buyer and a seller. The value is derived from on an underlying asset or assets. Common derivatives use stocks, commodities, currencies, bonds, or interest rates as the underlying asset for the contract.
 * Are you a decentralized exchange?
 > No, MARKET is a protocol to enable the trading of decentralized derivative like contracts.  Third parties will write the application layers on top of the protocol and we hope to create an API layer to facilitate this as well. 
 * Who will host MARKET's order books?
