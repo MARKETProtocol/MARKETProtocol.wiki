@@ -1,8 +1,12 @@
 * What is a derivative?
 * Are you a decentralized exchange?
+> No, MARKET is a protocol to enable the trading of decentralized derivative like contracts.  Third parties will write the application layers on top of the protocol and we hope to create an API layer to facilitate this as well. 
 * Who will host MARKET's order books?
-* Is MARKET free to use?
+> Third party order book hosts, called nodes will be provided with an API that easy allows them to host an order book.  Nodes, in turn may charge fees for the services they provide.  These fee's are not determined by MARKET and are set directly by the node.
+* Does MARKET charge a fee to use the protocol?
+> MARKET doesn't charge any fees.  Nodes however may set a fee for their services of hosting order books.
 * How is the needed collateral for an open position calculated?
+> All positions are always fully collateralized, meaning the maximum possible loss for a position is the required amount of collateral to open that position. For a buyer, the maximum possible loss is calculated as the price of the trade minus the `PRICE_FLOOR` times the qty transacted.  Conversely, if you are opening a short position the maximum loss is calculated as `PRICE_CAP` minus the price of the trade.  Upon filling an order both parties commit their respective maximum loss to the collateral pool.
 * If I want to short sell a contract, do I need to borrow or pay any fees?
 * When is my collateral returned to me and able to be withdrawn?
 * What happens if I hold an open position through contract expiration?
