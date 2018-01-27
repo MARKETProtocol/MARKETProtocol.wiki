@@ -1,4 +1,4 @@
 ## Welcome to the MARKET wiki!
 
-[Documentation](http://docs.marketprotocol.io)
+All documentation has been moved [here](http://docs.marketprotocol.io)
 
